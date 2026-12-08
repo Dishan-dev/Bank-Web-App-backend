@@ -11,6 +11,22 @@ The PrimeCore backend powers the banking services behind the PrimeCore web app. 
 | Bank officers | Onboard customers, maintain financial records, review credit information, and manage assigned work. |
 | Administrators | Manage users, branches, officers, lending policies, audit records, and support conversations. |
 
+## Demo accounts
+
+Visitors can explore PrimeCore with these demo accounts, one for each role. Sign in with either the username or the email.
+
+| Role | Username | Email | Password |
+| --- | --- | --- | --- |
+| Administrator | `admin.demo` | `admin.demo@primecore.local` | `Demo@1234` |
+| Bank officer | `officer.demo` | `officer.demo@primecore.local` | `Demo@1234` |
+| Bank customer | `bank.customer.demo` | `bank.customer.demo@primecore.local` | `Demo@1234` |
+| Public customer | `public.customer.demo` | `public.customer.demo@primecore.local` | `Demo@1234` |
+
+- The bank officer works at the Colombo Main branch (`COL-001`).
+- The bank customer is assigned to that officer and has savings account `100000000001`.
+
+These accounts are shared, so please don't change their passwords or profile details.
+
 ## SpendIQ: spending and budgets
 
 SpendIQ helps customers keep a record of their spending and understand how it compares with their plans.
